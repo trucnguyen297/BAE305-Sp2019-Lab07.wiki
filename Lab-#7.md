@@ -1,4 +1,4 @@
-# Lab 7 - 
+# Lab 7 - Sensor and Feedback Control
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary
