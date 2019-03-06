@@ -2,20 +2,26 @@
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The goal of this lab was to explore line sensors and implement lien following. With the use of light sensors, our goal was to code our robot so that it would follow a black electrical tape path on the ground. Our path for this lab was a U in the format of a UK U. The goal was considered reached when our robot would follow the line and then do a 180 degree turn around when the robot reached the top of the U and could repeat this process four times.
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* Arduino Robot
+* Arduino Software on a laptop 
+* Micro USB Arduino Connector Cable
+* Black Tape on White Tiles 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
-# Test Equipment
-List multimeters and other equipment used for testing and creating results.
+1. Build and wire the robot as described in previous lab.
+2. Regather the data found in previous lab for the line sensor. 
+3. Open Arduino and write a code. This code should allow the robot to follow the black line. For example, write the code so that the when the left light sensor would read the black tape, the robot would turn left and when the right light sensor would read the black tape. Also, write the code so that the robot would run forward when both light sensors are reading the white tiles. If the robot is not reading the tape and tiles correctly, re-collect the data for the light sensors with a digital multimeter and modify the code accordingly. 
+4. Test the code and verify that the robot can follow the line without stopping. 
+5. Expand on the code written in step 3 so that the robot will detect the end of the line. In the code, make sure that the robot will detect the end of the line and then start the 180 degree turn. In our code, we did this by making the robot turn one wheel clockwise and the other wheel counterclockwise. 
+6. Test the code and verify that the robot will turn when the light sensors both read the black tape. 
+7. Modify the code in step 5 so that the robot will turn 180 degrees and then commence following the line again. Do this by changing the speed and duration of the turn. 
+8. Test the code and verify that the robot will start following the line again when the robot turns 180 degrees. 
+9. Modify the robot’s code so that the robot will be able to travel down and back to its original position twice. 
+10. Show the functioning robot to the TA and get verification that the robot is working. 
+# Test Equipment 
+ * Digital Multimeter (If needed) 
+* Pathway out of black tape on white tiles
 # Test Procedures
 How did you test the system to get your results
 # Test Results
