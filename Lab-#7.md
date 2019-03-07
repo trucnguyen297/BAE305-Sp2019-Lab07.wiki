@@ -23,7 +23,7 @@ The goal of this lab was to explore line sensors and implement lien following. W
  * Digital Multimeter (If needed) 
 * Pathway out of black tape on white tiles
 # Test Procedures
-How did you test the system to get your results
+
 # Test Results
 The expected final result that we accomplished was that the robot could follow the black tape, then when it reached the end of line, it would turn around to repeat following the line. The loop kept going until we switched off the power of the robot. 
 # Discussion
