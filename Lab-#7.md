@@ -25,6 +25,7 @@ The goal of this lab was to explore line sensors and implement lien following. W
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-What are your results?
+The expected final result that we accomplished was that the robot could follow the black tape, then when it reached the end of line, it would turn around to repeat following the line. The loop kept going until we switched off the power of the robot. 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Even though the requirement of this lab was straightforward and short, but to be able to reach the final result. We had to divide the task into three minor tasks to succeed first before succeed the final one. The three minor tasks we made were writing Arduino codes to implement the car to follow the dark line first, then stop at the end of line to rotate for 180 degree, and finally repeat following the line.
+While coding the program for our robot, we had some difficulties that it took us multiple trials to recode and retest. The first major problem we had were involving implementing the car to sensor black and white to be able to follow the black tape. This happened because the sensor reading values were not correct, or could be because our robot sensor did not work well. The second problem we had were the robot could not move forward or turn left/right even thought the wheel-motors were rotating. With this problem, we had to test change the speed of the robot frequently  to find out the final correct ones. As well as when the robot need to rotate for 180 degree at the end of the line, the reading values of speed was quite sensitive as it could make the car move out of track easily with too high value, or could not rotate for a full 180 if the values were too low. 
